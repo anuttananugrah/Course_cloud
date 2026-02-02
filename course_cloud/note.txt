@@ -1,0 +1,21 @@
+create superuser
+
+
+py manage.py createsuperuser
+    username:
+    emai:
+    password
+    yes
+
+
+for admin page cutom thems
+
+-instal-> pip install django-unfold
+
+    then update app in settting befor admin appllicaton
+
+
+
+Tailwind site for custimization
+--------------------------------
+    Tailwindflex
